@@ -57,7 +57,7 @@ Boot your Linux VM in **Headless Mode** to save system resources.
 ### 2. Find the IP Address of Your Linux Machine
 In your Linux terminal, run:
 ```bash
-ip addr
+ifconfig -a
 ```
 <img width="1440" height="710" alt="ifconfig-command" src="https://github.com/user-attachments/assets/414d8608-8d4f-47e3-beaa-73ebbf36b1ed" />
 
